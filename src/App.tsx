@@ -1,4 +1,5 @@
 import React, { lazy, Suspense, useEffect, useState } from 'react';
+import SocialFollowWidget from './components/SocialFollowWidget';
 import { ECO_STORAGE_KEYS, readEcoCookie, setEcoCookie, writeSessionPreference } from './clientStorage';
 import {
   ArrowUpRight,
@@ -199,10 +200,11 @@ function HomePage() {
           <p className="hero-subtitle">A cheerful place for story ideas, drawings, and little projects. The examples here can be personalized with creations that are okay to share.</p>
           <div className="hero-actions standardized-actions">
             <a className="primary-button logo-button hero-cta" href="https://0661619230.com"><ThemeModeIcon /> 0661619230.com <ArrowUpRight size={16} /></a>
-            <a className="secondary-button hero-cta" href={PARENT_PROFILE_URL} target="_blank" rel="noreferrer"><Github size={16} /> GitHub profile <ArrowUpRight size={15} /></a>
+            <a className="secondary-button hero-cta" href="https://github.com/KhadijaDaughter" target="_blank" rel="noreferrer"><Github size={16} /> GitHub profile <ArrowUpRight size={15} /></a>
             <a className="secondary-button hero-cta" href="/about.html"><Info size={16} /> About <ArrowUpRight size={15} /></a>
             <a className="secondary-button hero-cta" href="/music.html"><AudioLines size={16} /> Music <ArrowUpRight size={15} /></a>
           </div>
+           <SocialFollowWidget />
           <p className="hero-caption">Imagine · make · share safely</p>
         </div>
       </section>
