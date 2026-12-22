@@ -216,8 +216,6 @@ function HomePage() {
       </section>
       <ContributionWeekEmbed
         site="khadijadaughter"
-        repository="KhadijaDaughter/KhadijaDaughter.github.io"
-        branch="main"
       />
       {isAvatarOpen && (
         <div
